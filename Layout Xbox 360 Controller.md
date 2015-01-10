@@ -11,6 +11,7 @@
 * [Neo Geo AES](#neoaes)
 * [NES](#nes)
 * [Nintendo 64](#n64)
+* [Nintendo DS](#nds)
 * [Playstation 2](#ps2)
 * [Playstation Portable](#psp)
 * [PS1/PSX](#ps1)
@@ -248,6 +249,27 @@ C Buttons (Right Joystick)
 L (LB)
 R (RB)
 Z Trigger (RT)
+Start (Start)
+Select (Select)
+Exit emulator (Guide)
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
+````
+
+<a name="nds"></a>
+***
+#### Nintendo DS
+
+````
+Primary Control: Joystick, Dpad
+Stylus Control: Joystick
+Stylus Click: RB
+A (B)
+B (A)
+Y (X)
+X (Y)
+L (LT)
+R (RT)
 Start (Start)
 Select (Select)
 Exit emulator (Guide)
