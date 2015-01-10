@@ -9,6 +9,7 @@
 * Neo Geo (aka "AES")
 * Neo Geo CD (aka "CDZ")
 * Nintendo 64
+* Nintendo DS
 * Nintendo Entertainment System
 * Nintendo Gamecube
 * Nintendo Wii
