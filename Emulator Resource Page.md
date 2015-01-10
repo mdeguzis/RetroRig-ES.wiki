@@ -14,14 +14,14 @@ This wiki entry will serve as a resource to locate emulators, if you so wish to 
 <a name="review"></a>
 ***
 ### Emulators under review
-If you wish to see emulators being currently assessed, considered, or researched for RetroRig, please see the following list:
-* [Ubuntu](https://github.com/ProfessorKaos64/RetroRig/wiki/Emulators-under-review)
+If you wish to see emulators being currently assessed, considered, or researched for RetroRig-ES, please see the following list:
+* [Ubuntu](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/Emulators-under-review)
 * Debian Jessie
 
 <a name="list"></a>
 ***
 ### List of Known Dedicated Emulators
-Below is a listing of known emulators I have come into contact with, and have pooled from various sites around the web. Please be aware not all emulators listed below are complete projects. The word, in and of itself, is subjective, so I did not include any flags to note as such. Any issues you have with testing emulators that are not listed as the project default (see: [Suggested Emulators](https://github.com/ProfessorKaos64/RetroRig/wiki/Advanced-Configuration#emus)) are not supported by the team. The RetroRig team will do its best to address supported emulator issues, but working with upstream devs sometimes takes time. If you need an immediate answer or help, please see that emulators project page or source website.
+Below is a listing of known emulators I have come into contact with, and have pooled from various sites around the web. Please be aware not all emulators listed below are complete projects. The word, in and of itself, is subjective, so I did not include any flags to note as such. Any issues you have with testing emulators that are not listed as the project default (see: [Suggested Emulators](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/Advanced-Configuration#emus)) are not supported by the team. The RetroRig-ES team will do its best to address supported emulator issues, but working with upstream devs sometimes takes time. If you need an immediate answer or help, please see that emulators project page or source website.
 
 * **Atari 2600:**    
 [Stella](http://stella.sourceforge.net/) | [z26](www.whimsey.com/z26)
@@ -58,13 +58,13 @@ Below is a listing of known emulators I have come into contact with, and have po
 * **PC-FX:**  
 [Mednafen](http://mednafen.sourceforge.net/)
 * **Sega 32X**  
-[Gens GS](https://github.com/ProfessorKaos64/RetroRig/wiki/Gens-GS)
+[Gens GS](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/Gens-GS)
 * **Sega CD**  
-[KEGA Fusion](http://www.carpeludum.com/kega-fusion/) | [Gens GS](https://github.com/ProfessorKaos64/RetroRig/wiki/Gens-GS)
+[KEGA Fusion](http://www.carpeludum.com/kega-fusion/) | [Gens GS](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/Gens-GS)
 * **Sega Dreamcast**  
 [lxdream](https://wiki.debian.org/lxdream)
 * **Sega Genesis:**  
-[Mednafen](http://mednafen.sourceforge.net/) | [Dgen](http://tamentis.com/projects/dgen/) | [Gens GS](https://github.com/ProfessorKaos64/RetroRig/wiki/Gens-GS)
+[Mednafen](http://mednafen.sourceforge.net/) | [Dgen](http://tamentis.com/projects/dgen/) | [Gens GS](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/Gens-GS)
 * **Sega Master System:**    
 [Mednafen](http://mednafen.sourceforge.net/)
 * **Sega Saturn**  
@@ -84,9 +84,9 @@ Below is a listing of known emulators I have come into contact with, and have po
 * **Wonderswan:**    
 [Mednafen](http://mednafen.sourceforge.net/)
 * **Sega arcade cabinets:**      
-[Super Model 3 (Model 3)](https://github.com/ProfessorKaos64/RetroRig/wiki/Supermodel) | 
-[Satourne (S-TV)](https://github.com/ProfessorKaos64/RetroRig/wiki/Satourne) | 
-[Nebua M2 (Model 2)](https://github.com/ProfessorKaos64/RetroRig/wiki/Nebula-M2)
+[Super Model 3 (Model 3)](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/Supermodel) | 
+[Satourne (S-TV)](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/Satourne) | 
+[Nebua M2 (Model 2)](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/Nebula-M2)
 
 
 <a name="list"></a>

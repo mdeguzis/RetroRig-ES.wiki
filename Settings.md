@@ -10,12 +10,12 @@
 ***
 ### Intro
 
-This section serves as a statement to the current preset, adjustable, and future plans for settings from within RetroRig. For manual adjustment advice and help, please see the [Advanced Configuration](https://github.com/ProfessorKaos64/RetroRig/wiki/2.-Advanced-Configuration) page on the wiki.
+This section serves as a statement to the current preset, adjustable, and future plans for settings from within RetroRig-ES. For manual adjustment advice and help, please see the [Advanced Configuration](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/2.-Advanced-Configuration) page on the wiki.
 
 <a name="current"></a>
 ***
 ### Current settings
-Please refer to the [individual components](https://github.com/ProfessorKaos64/RetroRig/wiki/Individual-Components) page.
+Please refer to the [individual components](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/Individual-Components) page.
 
 <a name="currentadj"></a>
 ***
@@ -58,4 +58,4 @@ In almost all cases, I tried to use a layout that was as true to the original ga
 <a name="layouts"></a>
 ***
 ### Controller layouts
-Please refer the layouts listing on the [gamepad](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads) wiki page for what buttons do what for a given controller. I broke this out to each controllers own page due to sheer size of what it was becoming.
+Please refer the layouts listing on the [gamepad](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/Gamepads) wiki page for what buttons do what for a given controller. I broke this out to each controllers own page due to sheer size of what it was becoming.

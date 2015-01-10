@@ -21,7 +21,7 @@ PSSPP can run your PSP games on your PC in full HD resolution, and play them on 
 ###  Configuration File Locations
 The configuraiton files for this component are located at:
 ```
-/home/your_user/.retrorig/.config/ppsspp/PSP/SYSTEM
+/home/your_user/.retrorig-es/.config/ppsspp/PSP/SYSTEM
 ```
 
 <a name="games"></a>
@@ -47,17 +47,17 @@ Currently, the PS Button / Xbox Guide button will exit the emulator, due to the 
 ***
 ### Default Graphics Settings
 
-By default, PPSSPP has rather low graphical settings, so it can still run on crumby hardware. I have largely kept these settings to an extent. To modify these settings for RetroRig (until they are built into the settings menu), perform the following when not in ROM Collection Browser or RetroRig itself:
+By default, PPSSPP has rather low graphical settings, so it can still run on crumby hardware. I have largely kept these settings to an extent. To modify these settings for RetroRig-ES (until they are built into the settings menu), perform the following when not in ROM Collection Browser or RetroRig-ES itself:
 
-`nano ~/.retrorig/.xbmc/userdata/addon_data/script.games.rom.collection.browser/config.xml`
+`nano ~/.retrorig-es/.xbmc/userdata/addon_data/script.games.rom.collection.browser/config.xml`
 
 Locate the line:
 
 `<emulatorParams>--fullscreen --escape-exit "%ROM%"</emulatorParams>`
 
-Simply remove `--escape-exit` and relaunch RetroRig / ROM Collection Browser. Hitting the [hotkey assigned](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads#layouts) to your gamepad will now open the PPSSPP menu where you can update the graphics settings. The best guide I have found thus far is the [Beginner's Guide](http://forums.ppsspp.org/showthread.php?tid=5352) on the PPSSPP forums. There you will find some very good recommended settings. 
+Simply remove `--escape-exit` and relaunch RetroRig-ES / ROM Collection Browser. Hitting the [hotkey assigned](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/Gamepads#layouts) to your gamepad will now open the PPSSPP menu where you can update the graphics settings. The best guide I have found thus far is the [Beginner's Guide](http://forums.ppsspp.org/showthread.php?tid=5352) on the PPSSPP forums. There you will find some very good recommended settings. 
 
-Once you have your settings configured, you can re-insert the `--escape-exit` once you exit RetroRig.
+Once you have your settings configured, you can re-insert the `--escape-exit` once you exit RetroRig-ES.
 
 By default, my implementation of PPSSPP includes these key settings:
 
@@ -79,7 +79,7 @@ Of course, all settings are up for debate, and if you have any trouble, or would
 Below is a listing of current bugs, quirks, or otherwise odd issues that currently affect the current PSP emulator (PPSSPP). Please submit an issue ticket if your problem falls outside of what is listed here.
 
 ##### PPSSPP interface button mappings reported incorrectly
-There is a rather odd bug in the current build RetroRig uses for its PSP emulator (PPSSPP v.0.9.8-1406-gd040b98). PS3 DS3 Sixaxis (USB) Controls are reported incorrectly in the settings screen but function fine if you launch and play a game. This is all well and good within RetroRig when you are just playing a game, but if you wish to exit RetroRig and configure anything, you must use the mouse, as PPSSPP interprets the incorrect mappings, rather than their actual event code you pressed prior. 
+There is a rather odd bug in the current build RetroRig-ES uses for its PSP emulator (PPSSPP v.0.9.8-1406-gd040b98). PS3 DS3 Sixaxis (USB) Controls are reported incorrectly in the settings screen but function fine if you launch and play a game. This is all well and good within RetroRig-ES when you are just playing a game, but if you wish to exit RetroRig-ES and configure anything, you must use the mouse, as PPSSPP interprets the incorrect mappings, rather than their actual event code you pressed prior. 
 
 This is a reported issue that you can track on [hrydgard/ppsspp](https://github.com/hrydgard/ppsspp/issues/6473)
 

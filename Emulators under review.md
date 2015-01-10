@@ -6,23 +6,23 @@
 <a name="review"></a>
 ***
 ###  Under review 
-* [Yabause (Sega Saturn)](https://github.com/ProfessorKaos64/RetroRig/wiki/Yabause)
+* [Yabause (Sega Saturn)](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/Yabause)
    * Status: In Testing
    * Problems:Does not map controls correctly for PS3 controllers, requiring custom keyboard translated mappings.
    * Notes: Further review required.
-* [FreeDO (3DO)](https://github.com/ProfessorKaos64/RetroRig/wiki/FreeDO)
+* [FreeDO (3DO)](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/FreeDO)
    * Status: Investigation
    * Problems: N/A
    * Notes: Trouble compiling, needs another look
-* [Super Model 3 (Sega Arcade Games)](https://github.com/ProfessorKaos64/RetroRig/wiki/Supermodel)
+* [Super Model 3 (Sega Arcade Games)](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/Supermodel)
    * Status: In Testing
    * Problems: Xbox controllers over xboxdrv lack precision
    * Notes: works well for games supported by project lead. Should be supported in the future.
-* [Satourne (S-TV Arcade Hardware)](https://github.com/ProfessorKaos64/RetroRig/wiki/Satourne)
+* [Satourne (S-TV Arcade Hardware)](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/Satourne)
    * Status: Investigation
    * Problems: N/A
    * Notes: Need source code, documentation.
-* [Nebua M2 (Sega Model 2 / Variations)](https://github.com/ProfessorKaos64/RetroRig/wiki/Nebula-M2)
+* [Nebua M2 (Sega Model 2 / Variations)](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/Nebula-M2)
    * Status: Investigation
    * Problems: N/A
    * Notes: Need source code, documentation.

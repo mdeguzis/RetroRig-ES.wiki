@@ -4,7 +4,7 @@
 * [BIOS Files](#bios)
 * [System Requirements](#sysreq)
 * [Default Settings](#defaultgfx)
-* [Running Games with PCSX2 Under RetroRig](#running)
+* [Running Games with PCSX2 Under RetroRig-ES](#running)
 * [Troubleshooting](#troubleshooting)
 * [Known games to have issues with PCSX2](#issuesgames)
 
@@ -23,19 +23,19 @@ Source: [Wikipedia](http://en.wikipedia.org/wiki/PCSX2)
 ***
 ###  Configuration File Locations
 ```
-.retrorig/.config/pcsx2
-.retrorig/.config/pcsx2/inis
+.retrorig-es/.config/pcsx2
+.retrorig-es/.config/pcsx2/inis
 ```
 
 <a name="bios"></a>
 ***
 ###  BIOS Files (required component)
-PXSX2 requires a BIOS be placed in the proper location to function properly. In the current version used by RetroRig (SVN, 1.3.0.0), this typically is one file, but I have been told in IRC at times, newer versions may require sets of files or archives. The `RetroRig/BIOS/PCSX2` directory is symlinked to the config directory of PCSX2 so you don't have to remember to place them in the typical `~/.retrorig/.config/pcsx2/bios` directory, and use the structured `~/RetroRig/BIOS` folders.
+PXSX2 requires a BIOS be placed in the proper location to function properly. In the current version used by RetroRig-ES (SVN, 1.3.0.0), this typically is one file, but I have been told in IRC at times, newer versions may require sets of files or archives. The `RetroRig-ES/BIOS/PCSX2` directory is symlinked to the config directory of PCSX2 so you don't have to remember to place them in the typical `~/.retrorig-es/.config/pcsx2/bios` directory, and use the structured `~/RetroRig-ES/BIOS` folders.
 
 ##### There are currently two ways to load BIOS files:
 
-1. Use the main setup file, `retrorig_setup.sh` you used to install RetroRig, under RetroRig Settings > BIOS Loader. This function is needed, due to PCSX2's configuration file explicity needing the exact file name specified, in contrast to Mednafen expecting the file based on the ROM you are using.
-2. Use the RetroRig Settings menu from the main XBMC window (beta only at the moment). Navigate to Emulator Settings > PCSX2. The emulator will launch, which you can then use to select your BIOS file in it's BIOS/Plugin selector.
+1. Use the main setup file, .retrorig-es_setup.sh` you used to install RetroRig-ES, under RetroRig-ES Settings > BIOS Loader. This function is needed, due to PCSX2's configuration file explicity needing the exact file name specified, in contrast to Mednafen expecting the file based on the ROM you are using.
+2. Use the RetroRig-ES Settings menu from the main XBMC window (beta only at the moment). Navigate to Emulator Settings > PCSX2. The emulator will launch, which you can then use to select your BIOS file in it's BIOS/Plugin selector.
 
 BIOS files **will not** be provided. Please do not ask for them.
 
@@ -77,8 +77,8 @@ There are number of tweaks I have made to PCSX2, and they will always be up for 
 
 <a name="running"></a>
 ***
-###  Running Games with PCSX2 Under RetroRig
-It was quite an ordeal to find a cohesive solution to making PCSX2 gamepad-friendly and workable under RetroRig. The general process involves
+###  Running Games with PCSX2 Under RetroRig-ES
+It was quite an ordeal to find a cohesive solution to making PCSX2 gamepad-friendly and workable under RetroRig-ES. The general process involves
 1. Copying the proper ini files as usual
 2. Including the utility antimicro (compiled form source) to handle modifier keys
 3. Juggling the proper key sequence to properly close PCSX2's main GUI window, due to the `--nogui` option ever exiting properly form a console launch.
@@ -96,11 +96,11 @@ AntiMicro will launch in a hidden mode when you launch a PS2 game. When you exit
 <a name="troubleshooting"></a>
 ***
 ###  Troubleshooting
-There are a number of things to try and get more stable or perfect playback. Due to this emulator just being recently added, scenarios and fixes will show up here over time. Please consider beta testing RetroRig for us to help identify game compatibility.
+There are a number of things to try and get more stable or perfect playback. Due to this emulator just being recently added, scenarios and fixes will show up here over time. Please consider beta testing RetroRig-ES for us to help identify game compatibility.
 
 ##### I get gridlines on my game(s)!!!
 In testing, games such as Mega Man X Collection and Metal Slug Anthology gave me this issue as well. Try these settings to correct your gridlines:
-* While the game is launched in RetroRig, perform `Alt`+`TAB` and select PCSX2. 
+* While the game is launched in RetroRig-ES, perform `Alt`+`TAB` and select PCSX2. 
 * System > Pause
 * Config > Video (GS) > Plugin Settings
 * Texture Filtering set to `Off`

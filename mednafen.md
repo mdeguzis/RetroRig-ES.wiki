@@ -1,7 +1,7 @@
 ### Table of Contents
 * [About Mednafen](#about)
 * [Configuration File Locations](#config)
-* [Pre-configured changes for RetroRig](#preconfig)
+* [Pre-configured changes for RetroRig-ES](#preconfig)
 * [Gamepad Controls and Shortcuts](#gamepad)
 * [BIOS Files](#bios)
 * [SDL2 Support](#sdl2)
@@ -19,12 +19,12 @@ Mednafen is an acronym for "My Emulator Doesn't Need A Frickin' Excellent Name" 
 ###  Configuration File Locations
 The configuraiton files for this component are located at:
 ```
-/home/your_user/.retrorig/.retrorig/.mednafen/
+/home/your_user/.retrorig-es/.retrorig-es/.mednafen/
 ```
 
 <a name="preconfig"></a>
 ***
-###  Pre-configured changes for RetroRig
+###  Pre-configured changes for RetroRig-ES
 This section will expand in the future, but I will briefly go over what I change in the default configuration file.
 * Pre-configured control mappings
 * Aspect ratio set to original aspect (stretch X, Y without distortion)
@@ -47,11 +47,11 @@ This section will expand in the future, but I will briefly go over what I change
 ***
 ###  BIOS Files
 
-Some consoles require bios files be placed in the RetroRig/BIOS/Mednafen folder or the Mednafen ROMs folder. Please reference the below list for some help.
+Some consoles require bios files be placed in the RetroRig-ES/BIOS/Mednafen folder or the Mednafen ROMs folder. Please reference the below list for some help.
 
 ***
 ##### PSX/PS1
-The PSX support requires you to place the correct BIOS image files in the correct location. This location is currently set in the mednafen configuration file as `RetroRig/BIOS/Mednafen`. DO NOT rename other revisions/regions of the BIOS to match the expected filenames, or you'll likely cause emulation glitches.
+The PSX support requires you to place the correct BIOS image files in the correct location. This location is currently set in the mednafen configuration file as `RetroRig-ES/BIOS/Mednafen`. DO NOT rename other revisions/regions of the BIOS to match the expected filenames, or you'll likely cause emulation glitches.
 
 The only [acceptable rename](http://mednafen.sourceforge.net/documentation/psx.html#Section_firmware_bios) is noted below:
 
@@ -80,7 +80,7 @@ This is currently only in the beta, and is used to better take advantage of key 
 <a name="ppa"></a>
 ***
 ###  About Mednafen
-Starting in the beta branch, RetroRig colloborators are in the beginning stages of offering a PPA to provide our custom pacakges. The struture of Mednafens package follows:
+Starting in the beta branch, RetroRig-ES colloborators are in the beginning stages of offering a PPA to provide our custom pacakges. The struture of Mednafens package follows:
 ```
 Accepted:
 OK: mednafen_0.9.36.2.1.orig.tar.bz2
@@ -94,4 +94,4 @@ mednafen (0.9.36.2.1) trusty; urgency=medium
 ```
 In the above Debian strucure, the additional ".1" suffix added to the original package name denotes our patch level.
 
-For all other PPA information, please see the [PPA Information](https://github.com/ProfessorKaos64/RetroRig/wiki/PPA) wiki page.
+For all other PPA information, please see the [PPA Information](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/PPA) wiki page.

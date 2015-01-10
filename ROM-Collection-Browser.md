@@ -18,7 +18,7 @@ With this XBMC addon you can browse and launch emulator roms and standalone game
 ***
 ###  Using ROM Collection Browser
 
-Using RCB is quite easy. Refer to the [gamepads](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads) section for the layout of the controller you are using. Most of it is self explanatory, but here are some hints:
+Using RCB is quite easy. Refer to the [gamepads](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/Gamepads) section for the layout of the controller you are using. Most of it is self explanatory, but here are some hints:
 
 <a name="r-context"></a>
 ##### The Context Menu  
@@ -35,13 +35,13 @@ Summary of browsing actions
 * Right - Game info)
 * Right (twice) - Game artwork view
 * Up/Down - browser games
-* "C" on your keybaord, or the assigned gamepad button ([Gamepad Layouts](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads#layouts))
+* "C" on your keybaord, or the assigned gamepad button ([Gamepad Layouts](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/Gamepads#layouts))
 
 <a name="r-import"></a>
 ##### Importing Games / Artwork and Info
 A common question or issue is folks not getting the proper game artwork or meta information. There are a few things you can do:
 * Try a different scraper as the first one in the list when importing games
-* Choose to "rescrape selected title" using the context menu (C on keybaord or see the [gamepads](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads#layouts) section for XBMC controls)
+* Choose to "rescrape selected title" using the context menu (C on keybaord or see the [gamepads](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/Gamepads#layouts) section for XBMC controls)
 * Visit the game scraper's website, and manually search for the game. Often enough, you can simply adjust the title of the Game, and it will pull in the proper animation
 * Adjust the scraping mode to a more "loose" mode that may match the title you are looking for
 * Add the game art manually from file ("local" scraper option)
@@ -59,13 +59,13 @@ For all other information, please see the [RCB Google Code](https://code.google.
 
 <a name="r-settings"></a>
 ##### Changing emulator Launch settings
-RetroRig (since 0.9.x) uses it's own "dotfile", meaning, instead of configuration files living in your user directory in areas like `~/.xbmc` or `~/.mame`, the project employs its own dotfile called `.retrorig`. This is done to separate our configuration files from anything the user has, avoiding confrontation and conflicting scenarios.
+RetroRig-ES (since 0.9.x) uses it's own "dotfile", meaning, instead of configuration files living in your user directory in areas like `~/.xbmc` or `~/.mame`, the project employs its own dotfile called `.retrorig-es`. This is done to separate our configuration files from anything the user has, avoiding confrontation and conflicting scenarios.
 
 ##### Method 1
-For Ubuntu Beta Users (soon to merge to master after testing), you can use the "RetroRig Settings" menu from the main screen of RetroRig. Some files are text-only and require editing those files and knowledge of how to do so. Please see the [Individual Components](https://github.com/ProfessorKaos64/RetroRig/wiki/Individual-Components) page for help, as well as the [Advanced Configuration](https://github.com/ProfessorKaos64/RetroRig/wiki/Advanced-Configuration) wiki page. Both of those pages will expand over time.
+For Ubuntu Beta Users (soon to merge to master after testing), you can use the "RetroRig-ES Settings" menu from the main screen of RetroRig-ES. Some files are text-only and require editing those files and knowledge of how to do so. Please see the [Individual Components](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/Individual-Components) page for help, as well as the [Advanced Configuration](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/Advanced-Configuration) wiki page. Both of those pages will expand over time.
 
 ##### Method 2
-One way to tweak your settings (rather than copy files outside retrorig into the ~/.retrorig area), is to remove the emulator params, and relaunch RCB. This time the emulator will pop up (for those that have a gui), and you can tweak your settings. Otherwise, please see the emulators standalone wiki page for configuration file locations.
+One way to tweak your settings (rather than copy files outside.retrorig-es into the ~/.retrorig-es area), is to remove the emulator params, and relaunch RCB. This time the emulator will pop up (for those that have a gui), and you can tweak your settings. Otherwise, please see the emulators standalone wiki page for configuration file locations.
 
 Example:
 
@@ -88,8 +88,8 @@ Replace the second lines option when you are done.
 ###  Configuration File Locations
 The configuraiton files for this component are located at:
 ```
-/home/your_user/.retrorig/.xbmc/addons/script.games.rom.collection.browser
-/home/your_user/.retrorig/.xbmc/userdata/addon_data/script.games.rom.collection.browser
+/home/your_user/.retrorig-es/.xbmc/addons/script.games.rom.collection.browser
+/home/your_user/.retrorig-es/.xbmc/userdata/addon_data/script.games.rom.collection.browser
 ```
 
 <a name="manual"></a>
@@ -102,16 +102,16 @@ The configuraiton files for this component are located at:
   <gameclient />
   <emulatorCmd>/usr/games/mame</emulatorCmd>
   <emulatorParams>"%ROM%"</emulatorParams>
-  <romPath>/home/test/RetroRig/ROMs/MAME/*.zip</romPath>
+  <romPath>/home/test/RetroRig-ES/ROMs/MAME/*.zip</romPath>
   <saveStatePath />
   <saveStateParams />
-  <mediaPath type="boxfront">/home/test/RetroRig/Artwork/MAME/boxfront/%GAME%.*</mediaPath>
-  <mediaPath type="title">/home/test/RetroRig/Artwork/MAME/title/%GAME%.*</mediaPath>
-  <mediaPath type="gameplay">/home/test/RetroRig/Artwork/MAME/gameplay/%GAME%.*</mediaPath>
-  <mediaPath type="action">/home/test/RetroRig/Artwork/MAME/action/%GAME%.*</mediaPath>
-  <mediaPath type="marquee">/home/test/RetroRig/Artwork/MAME/marquee/%GAME%.*</mediaPath>
-  <mediaPath type="romcollection">/home/test/RetroRig/Artwork/MAME/RCB/%ROMCOLLECTION%.*</mediaPath>
-  <mediaPath type="cabinet">/home/test/RetroRig/Artwork/MAME/cabinet/%GAME%.*</mediaPath>
+  <mediaPath type="boxfront">/home/test/RetroRig-ES/Artwork/MAME/boxfront/%GAME%.*</mediaPath>
+  <mediaPath type="title">/home/test/RetroRig-ES/Artwork/MAME/title/%GAME%.*</mediaPath>
+  <mediaPath type="gameplay">/home/test/RetroRig-ES/Artwork/MAME/gameplay/%GAME%.*</mediaPath>
+  <mediaPath type="action">/home/test/RetroRig-ES/Artwork/MAME/action/%GAME%.*</mediaPath>
+  <mediaPath type="marquee">/home/test/RetroRig-ES/Artwork/MAME/marquee/%GAME%.*</mediaPath>
+  <mediaPath type="romcollection">/home/test/RetroRig-ES/Artwork/MAME/RCB/%ROMCOLLECTION%.*</mediaPath>
+  <mediaPath type="cabinet">/home/test/RetroRig-ES/Artwork/MAME/cabinet/%GAME%.*</mediaPath>
 ```
 ##### Code explanation
 In the example above, you will see a common block of XML you can alter for ROM Collection Browser, if you should want to use other emulators. Much of this and other information can be found on the [RCB Main Website](http://code.google.com/p/romcollectionbrowser/). 
@@ -175,7 +175,7 @@ Here you can change the order of the scrapers or delete the ones already made. T
 <a name="Emulator specific configurations"></a>
 ***
 ### Formats
-RCB accepts many formats for emulators, as well as many launch flags and options. Below is how RetroRig currently has these setup:
+RCB accepts many formats for emulators, as well as many launch flags and options. Below is how RetroRig-ES currently has these setup:
 
 #### Atari 2600
 Emulator in use: Stella  
@@ -188,7 +188,7 @@ Notes:
 Emulator in use: Mednafen  
 Emulator parameters: %ROM%    
 Accepted formats for ROMs: *.lnx  
-Notes:  Requires BIOS bios files, see [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/mednafen)
+Notes:  Requires BIOS bios files, see [Mednafen](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/mednafen)
 
 ***
 #### Game Boy  
@@ -216,21 +216,21 @@ Notes:
 Emulator in use: MAME (Ubuntu build)    
 Emulator parameters: %ROM%      
 Accepted formats for ROMs: *.zip  
-Notes: Some games require BIOS files to be placed under RetroRig/ROMs/MAME  
+Notes: Some games require BIOS files to be placed under RetroRig-ES/ROMs/MAME  
 
 ***
 #### Neo-Geo AES
 Emulator in use: MESS  
 Emulator parameters: neocdz -cdrom "%ROM%"     
 Accepted formats for ROMs: *.zip   
-Notes: Requires BIOS files be placed under RetroRig/BIOS/MESS  
+Notes: Requires BIOS files be placed under RetroRig-ES/BIOS/MESS  
 
 ***
 #### Neo-Geo CDZ
 Emulator in use: MESS  
 Emulator parameters: neocdz -cdrom "%ROM%"     
 Accepted formats for ROMs: *.cue   
-Notes: Requires BIOS files be placed under RetroRig/BIOS/MESS  
+Notes: Requires BIOS files be placed under RetroRig-ES/BIOS/MESS  
 
 ***
 #### Nintendo 64
@@ -272,14 +272,14 @@ Notes:
 Emulator in use: mednafen    
 Emulator parameters: %ROM%  
 Accepted formats for ROMs: *.cue  
-Notes: You must specify .toc or .cue (with .bin or .img) file, if you use .bin directly, it will recognize how genesis/megadrive rom. Requires BIOS bios files, see [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/mednafen)
+Notes: You must specify .toc or .cue (with .bin or .img) file, if you use .bin directly, it will recognize how genesis/megadrive rom. Requires BIOS bios files, see [Mednafen](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/mednafen)
 
 ***
 #### Playstation 2 (PSX/PS1)
 Emulator in use: mednafen    
 Emulator parameters: %ROM%  
 Accepted formats for ROMs: *.cue, *.iso 
-Notes: Requires BIOS bios files, see [PCSX2](https://github.com/ProfessorKaos64/RetroRig/wiki/PCSX2) for more
+Notes: Requires BIOS bios files, see [PCSX2](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/PCSX2) for more
 
 ***
 #### Super Nintendo Entertainment System

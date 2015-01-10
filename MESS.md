@@ -11,23 +11,23 @@
 <a name="about"></a>
 ***
 ### About
-This section contains any supplimental documentation for running games using the MESS emulator in RetroRig. There is a TON of documentation for MESS on the [main website](www.mess.org), so this section serves only to help you run games with RetroRig, rather than blast you with information you don't need.
+This section contains any supplimental documentation for running games using the MESS emulator in RetroRig-ES. There is a TON of documentation for MESS on the [main website](www.mess.org), so this section serves only to help you run games with RetroRig-ES, rather than blast you with information you don't need.
 
 <a name="config"></a>
 ***
 ###  Configuration File Locations
 The configuraiton files for this component are located at:
 ```
-/home/your_user/.retrorig/.mess
+/home/your_user/.retrorig-es/.mess
 ```
 
 <a name="bios"></a>
 ***
 ### BIOS files
-A substantial portion of supported MESS systems require BIOS files to function properly. Generally this involves a zip file, created by you or someone else, that contains all the individual files needed to run the system. I will **not** provide these, as it is legally questionable. If you do possess these, you can load them with the "BIOS Loader" under the Settings Menu in RetroRig, or manually (seen below).  I will note what I have encountered as required files.
+A substantial portion of supported MESS systems require BIOS files to function properly. Generally this involves a zip file, created by you or someone else, that contains all the individual files needed to run the system. I will **not** provide these, as it is legally questionable. If you do possess these, you can load them with the "BIOS Loader" under the Settings Menu in RetroRig-ES, or manually (seen below).  I will note what I have encountered as required files.
 
 #### Placing the BIOS files manually
-Simply copy the zip archive into `BIOS/MESS` directory under the RetroRig install directory. You can also place these files into the sytem folder, such as under `RetroRig/ROMs/Neo-Geo/CDZ`
+Simply copy the zip archive into `BIOS/MESS` directory under the RetroRig-ES install directory. You can also place these files into the sytem folder, such as under `RetroRig-ES/ROMs/Neo-Geo/CDZ`
 
 In testing I have found these to be required BIOS files:
 
@@ -67,10 +67,10 @@ For example, say I wanted to run a Neo-Geo CDZ game:
 mess neocdz -cdrom ROMS/Neo-Geo/CDZ/AeroFighters/AeroFighters.cue
 ````
 ##### MESS console support
-Notice that the option is "CD-ROM," as well as the extension being ".cue" MESS uses "codenames" for each of the systems it supports. It is a good idea to bookmark the [Supported MESS systems](http://www.progettomma.net/mess/sysset.php) page so you know the proper code names for the consoles.  Keep in mind, this information is only intended for testing purposes, as all of this is preconfigured in RetroRig for [supported consoles](https://github.com/ProfessorKaos64/RetroRig/wiki/Installation#consoles).
+Notice that the option is "CD-ROM," as well as the extension being ".cue" MESS uses "codenames" for each of the systems it supports. It is a good idea to bookmark the [Supported MESS systems](http://www.progettomma.net/mess/sysset.php) page so you know the proper code names for the consoles.  Keep in mind, this information is only intended for testing purposes, as all of this is preconfigured in RetroRig-ES for [supported consoles](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/Installation#consoles).
 
 ##### MESS option flags
-Above, you can see some systems, such as Neo-GEO CDZ, use CD-ROM files. In that particular case, a few extensions are available, but ours uses a ".cue" extension (CD ROM "cue sheet"). Most "cart-based" systems like the Commodore 64 (or if RetroRig used MESS for SNES support) will use a "-cart" option flag such as:
+Above, you can see some systems, such as Neo-GEO CDZ, use CD-ROM files. In that particular case, a few extensions are available, but ours uses a ".cue" extension (CD ROM "cue sheet"). Most "cart-based" systems like the Commodore 64 (or if RetroRig-ES used MESS for SNES support) will use a "-cart" option flag such as:
 ````
 mess c64 -cart1 ROMs/Commodore\ 64/game.zip
 ````

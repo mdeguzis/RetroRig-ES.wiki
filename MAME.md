@@ -4,7 +4,7 @@
 * [System BIOS files](#bios)
 * [Running Games Under MAME](#games)
 * [Editing the Gamepad Controls](#gamepad)
-* [RetroRig settings for MAME](#settings)
+* [RetroRig-ES settings for MAME](#settings)
 * [Additional Reading](#readmore)
 
 <a name="about"></a>
@@ -19,16 +19,16 @@ The first public MAME release (0.1) was on February 5, 1997, by Nicola Salmoria.
 ###  Configuration File Locations
 The configuraiton files for this component are located at:
 ```
-/home/your_user/.retrorig/.mame
+/home/your_user/.retrorig-es/.mame
 ```
 
 <a name="bios"></a>
 ***
 ### BIOS files
-A substantial portion of supported MESS systems require BIOS files to function properly. Generally this involves a zip file, created by you or someone else, that contains all the individual files needed to run the system. I will **not** provide these, as it is legally questionable. If you do possess these, you can load them with the "BIOS Loader" under the Settings Menu in RetroRig, or manually (seen below).  Many ROMs, especially in the MAME4ALL ROMset, contain the necessary BIOS files inside the game archives.
+A substantial portion of supported MESS systems require BIOS files to function properly. Generally this involves a zip file, created by you or someone else, that contains all the individual files needed to run the system. I will **not** provide these, as it is legally questionable. If you do possess these, you can load them with the "BIOS Loader" under the Settings Menu in RetroRig-ES, or manually (seen below).  Many ROMs, especially in the MAME4ALL ROMset, contain the necessary BIOS files inside the game archives.
 
 #### Placing the BIOS files manually
-Simply copy the zip archive into `/RetroRig/BIOS/MAME` directory under the RetroRig install directory. You can also place these files into the system folder, such as under `RetroRig/ROMs/MAME/`
+Simply copy the zip archive into `/RetroRig-ES/BIOS/MAME` directory under the RetroRig-ES install directory. You can also place these files into the system folder, such as under `RetroRig-ES/ROMs/MAME/`
 
 Please see the "Checking/Verifying the required BIOS files" section below if you still have issues identifying the required files.
 
@@ -52,11 +52,11 @@ Please see the links in the [Additional Reading](#readmore) section below for mo
 
 Games run pretty effortlessly under the current implementation in Ubuntu 14.04 LTS. Some games will require you place the require ROM files (which most may refer to as the cabinet's BIOS) into one of two locations:
 
-`RetroRig/ROMs/MAME`  
+`RetroRig-ES/ROMs/MAME`  
 **or**  
-`RetroRig/BIOS/MAME`
+`RetroRig-ES/BIOS/MAME`
 
-Many games that are in a zip format contain the necessary ROM/BIOS files in them (especially if you used the MAME4ALL ROM-set), but many still need their respective files. You can check that files are required by exiting RetroRig and inputting this on the terminal, substituting `Your_Game` with the title of the file/game you have:
+Many games that are in a zip format contain the necessary ROM/BIOS files in them (especially if you used the MAME4ALL ROM-set), but many still need their respective files. You can check that files are required by exiting RetroRig-ES and inputting this on the terminal, substituting `Your_Game` with the title of the file/game you have:
 
 `mame Your_Game.zip`
 
@@ -73,8 +73,8 @@ Currently, the support gamepads allow the configuration menu to either be called
 
 <a name="settings"></a>
 ***
-### RetroRig settings for MAME
-RetroRig does the following general settings changes
+### RetroRig-ES settings for MAME
+RetroRig-ES does the following general settings changes
 * Preset controls for P1-P4
 * ini file locates predefined for ROM sets
 

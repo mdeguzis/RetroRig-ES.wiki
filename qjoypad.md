@@ -14,7 +14,7 @@ For the life of me, I could not get xboxdrv to map to the keyboard keys (mainly 
 ###  Configuration File Locations
 The configuraiton files for this component are located at:
 ```
-/home/your_user/.retrorig/.qjoypad3
+/home/your_user/.retrorig-es/.qjoypad3
 ```
 
 <a name="setup"></a>

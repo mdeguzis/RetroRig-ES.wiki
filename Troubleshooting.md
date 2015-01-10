@@ -26,7 +26,7 @@ Please see issue(s) #83 for more information
 ### Why do I get a blank screen when RCB sits a while?
 ![alt text](http://i.imgur.com/nrDFCUN.png "RCB Blank Screen")
 
-You sometimes may receive the above screen if RCB sits for an undetermined amount of time. The quick fix is to just back out the main RetroRig screen and then enter RCB (Rom Collection Browser) again. This issue is still being looked into. 
+You sometimes may receive the above screen if RCB sits for an undetermined amount of time. The quick fix is to just back out the main RetroRig-ES screen and then enter RCB (Rom Collection Browser) again. This issue is still being looked into. 
 
 You may also references this [RCB developer ticket](
 https://code.google.com/p/romcollectionbrowser/issues/detail?id=150&q=blank%20screen&colspec=ID%20Type%20Status%20Priority%20Milestone%20Owner%20Summary%20Modified) to follow the issue.
@@ -46,10 +46,10 @@ The curernt list of scraping websites (base on RCB's config.xml) is:
 * [www.giantbomb.com](http://www.giantbomb.com)
 * [www.maws.mameworld.info](http://www.mameworld.info/)
 
-Please refernce the [RCB Google page](https://code.google.com/p/romcollectionbrowser/wiki/ImportGames) on scrapers for more info. RetroRig does not maintain any of these scapers, and are solely maintained by the RCB developer.
+Please refernce the [RCB Google page](https://code.google.com/p/romcollectionbrowser/wiki/ImportGames) on scrapers for more info. RetroRig-ES does not maintain any of these scapers, and are solely maintained by the RCB developer.
 
 ##### MAME
-For MAME games, the artwork files are way too huge. At some point I **may** place the artwork archive into a torrent file, but I am not sure about the legality of such a thing. Please see the corresponding Rom Collection Browser [wiki entry](https://code.google.com/p/romcollectionbrowser/wiki/HowToAddMAMEOffline) to add Artwork to the offline scraper currently implemented. If you don't care about the artwork, you can carry on :) In summary , place the applicable image types into the premade folders RetroRig already has:
+For MAME games, the artwork files are way too huge. At some point I **may** place the artwork archive into a torrent file, but I am not sure about the legality of such a thing. Please see the corresponding Rom Collection Browser [wiki entry](https://code.google.com/p/romcollectionbrowser/wiki/HowToAddMAMEOffline) to add Artwork to the offline scraper currently implemented. If you don't care about the artwork, you can carry on :) In summary , place the applicable image types into the premade folders RetroRig-ES already has:
 
 * action   
 * cabinet
@@ -66,10 +66,10 @@ For GBA games, the images pulled down from the online scrapers seem to be corrup
 ### Help! XBMC freezes on start/exit!
 **This is now fixed in the Ubuntu beta branch(s)**
 
-This is a known issue (see issue [#45](https://github.com/ProfessorKaos64/RetroRig/issues/45)) with RetroRig. The hang on startup is not immediate until you try and press the _play button_. Myself and JC (a contributor to the project) are working actively to try and fix this annoying issue. It seems to be a skin issue, but we cannot rule that out. Performing a reboot, or killing the process, and finally restarting RetroRig solves the issue. What is happening is when XBMC loads or unloads the skin, or an image resource, it hangs.
+This is a known issue (see issue [#45](https://github.com/ProfessorKaos64/RetroRig-ES/issues/45)) with RetroRig-ES. The hang on startup is not immediate until you try and press the _play button_. Myself and JC (a contributor to the project) are working actively to try and fix this annoying issue. It seems to be a skin issue, but we cannot rule that out. Performing a reboot, or killing the process, and finally restarting RetroRig-ES solves the issue. What is happening is when XBMC loads or unloads the skin, or an image resource, it hangs.
 
 **First and foremost**  
-* Try to exit RetroRig/XBMC normally and restart RetroRig from the desktop or Unity taskbar.
+* Try to exit RetroRig-ES/XBMC normally and restart RetroRig-ES from the desktop or Unity taskbar.
 
 **Switch to another TTY line**
 * Press `CTRL`+`ALT`+`F2` to switch to another virtual TTY line

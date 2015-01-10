@@ -24,7 +24,7 @@ The configuraiton files for this component are located at:
 # <a name="install"</a>
 ### Installing
 
-RetroRig includes xboxdrv as part of its base install, but if you should need to add it manually for whatever reason, you can install it as so:
+RetroRig-ES includes xboxdrv as part of its base install, but if you should need to add it manually for whatever reason, you can install it as so:
 ````
 sudo apt-get install xboxdrv
 ````
@@ -32,7 +32,7 @@ sudo apt-get install xboxdrv
 
 # <a name="config"</a>
 ### Configuration
-RetroRig makes use of two files to enable controller support
+RetroRig-ES makes use of two files to enable controller support
 
 ##### The /etc/default/xboxdrv file*   
 This file dictates the number of controllers and attaches them to the xboxdrv service in sequence. Up to four controllers are supported.

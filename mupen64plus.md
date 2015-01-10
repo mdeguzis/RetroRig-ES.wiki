@@ -19,7 +19,7 @@ Mupen64Plus is Open Source, as it is required as a derivative of the GPLv2 softw
 ###  Configuration File Locations
 The configuraiton files for this component are located at:
 ```
-/home/your_user/.retrorig/.config/mupen64plus
+/home/your_user/.retrorig-es/.config/mupen64plus
 ```
 
 <a name="plugins"></a>
@@ -52,7 +52,7 @@ I also change the following in the config file:
 * Fullscreen video turned on
 * Screen width / length for fullscreen video
 
-I do not currently use the Rice video plugin, due to it being broken on Ubuntu 14.04 LTS at least. If I find a compatible version of this module for RetroRig, I would love to use it, since it adds a lot of very nice configuration options. Please submit an inquiry on the Conact page at [libregeek.org](http://www.libregeek.org) if you have had sucess under this distribution and this plugin.
+I do not currently use the Rice video plugin, due to it being broken on Ubuntu 14.04 LTS at least. If I find a compatible version of this module for RetroRig-ES, I would love to use it, since it adds a lot of very nice configuration options. Please submit an inquiry on the Conact page at [libregeek.org](http://www.libregeek.org) if you have had sucess under this distribution and this plugin.
 
 <a name="games"></a>
 ***
@@ -73,7 +73,7 @@ Some games will work better with the `Glide64Mk2`plugin, which you can of course
 
 Available Plugsins are listed under `/usr/lib/x86_64-linux-gnu/mupen64plus`. You can change your plugin type as so:
 
-**Line 309 of ~/.retrorig/.config/mupen64plus/mupen64plus.cfg**
+**Line 309 of ~/.retrorig-es/.config/mupen64plus/mupen64plus.cfg**
 ```
 VideoPlugin = "mupen64plus-video-glide64mk2.so"
 ```

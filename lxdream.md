@@ -19,7 +19,7 @@ You will likely get two error messages related to the BIOS. Due to legal reasons
 <a name="installing"></a>
 ***
 ### Installing
-Below is a rough guide of how I installed this on Ubuntu 14.04 LTS. The emulator is semi-functional, and therefore is not included by default in RetroRig. This relies on a library that have now transitioned to libaudiofile I believe, so a symlink must be made. The package must be installed ignoring the dependencies. If not, you must unpack and change the depends lines yourself. This may change in the future if this emulator is deemed acceptable.
+Below is a rough guide of how I installed this on Ubuntu 14.04 LTS. The emulator is semi-functional, and therefore is not included by default in RetroRig-ES. This relies on a library that have now transitioned to libaudiofile I believe, so a symlink must be made. The package must be installed ignoring the dependencies. If not, you must unpack and change the depends lines yourself. This may change in the future if this emulator is deemed acceptable.
 
 ````
 sudo apt-get install -y libesd0-dev libaudiofile-dbg

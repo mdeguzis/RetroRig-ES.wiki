@@ -17,7 +17,7 @@
 <a name="about"></a>
 ***
 ###  About
-This page serves as a landing page on information about RetroRig's packaging process, statuses, and other information.
+This page serves as a landing page on information about RetroRig-ES's packaging process, statuses, and other information.
 
 <a name="ubuntu"></a>
 ***
@@ -48,16 +48,16 @@ Below is the current state of packaging:
 
 To supply software in general, and to take control of the actual program versions that get installed, a Personal Package Archive (PPA) is utilized.  
 
-Firstly, not all programs have been packaged for Ubuntu. In RetroRig we try to make good for that. The goal is to finally move all unpacked software to the PPA.
+Firstly, not all programs have been packaged for Ubuntu. In RetroRig-ES we try to make good for that. The goal is to finally move all unpacked software to the PPA.
 
-Secondly, we like to control the software version of each backend that gets installed. A basic idea in RetroRig is to encapsulate the emulator installation and hide it from the end user. While doing so, we decide on a particular program version. By adding a prefix to its version tag, we can ensure that exactly this package gets installed, even if the official Ubuntu repositories provide a newer version. This mechanism is called *superseeding*.
+Secondly, we like to control the software version of each backend that gets installed. A basic idea in RetroRig-ES is to encapsulate the emulator installation and hide it from the end user. While doing so, we decide on a particular program version. By adding a prefix to its version tag, we can ensure that exactly this package gets installed, even if the official Ubuntu repositories provide a newer version. This mechanism is called *superseeding*.
 
 And thirdly, we have changed the source code of many programs in use. Be it bug fixes, feature improvements, or just compatibility for abandoned programs, if we see a need for improvement, we fork programs and amend them.
 
 Without further ado, a step-by-step tutorial will follow, that explains how the packaging process functions.
 
 <a name="ubuntu-step1"></a>
-![](http://www.libregeek.org/RetroRig/wiki-images/ubuntu-1.png)
+![](http://www.libregeek.org/RetroRig-ES/wiki-images/ubuntu-1.png)
 
 We need three thing to create a Debian package:
 
@@ -70,46 +70,46 @@ Those files can be downloaded at [Ubuntu packages](http://packages.ubuntu.com/pr
 Let's say we want to package MESS. Step 1 would be: [dsc, debian, source](http://packages.ubuntu.com/trusty/mess)
 
 <a name="ubuntu-step2"></a>
-![](http://www.libregeek.org/RetroRig/wiki-images/ubuntu-2.png)
+![](http://www.libregeek.org/RetroRig-ES/wiki-images/ubuntu-2.png)
 
-In RetroRig under `supplemental` we create a folder named after the program to be packaged. Furthermore we duplicate one of the build-x-ppa.sh-files and rename it after the program as well.  
+In RetroRig-ES under `supplemental` we create a folder named after the program to be packaged. Furthermore we duplicate one of the build-x-ppa.sh-files and rename it after the program as well.  
 
 ```
-x@y:~$ cd RetroRig/supplemental/
-x@y:~/RetroRig/supplemental$ mkdir mame
-x@y:~/RetroRig/supplemental$ cp build-gens-ppa.sh build-mame-ppa.sh
-x@y:~/RetroRig/supplemental$ cd mame
-x@y:~/RetroRig/supplemental/mame$ wget http://archive.ubuntu.com/ubuntu/pool/multiverse/m/mame/mame_0.152-0ubuntu2.dsc
-x@y:~/RetroRig/supplemental/mame$ wget http://archive.ubuntu.com/ubuntu/pool/multiverse/m/mame/mame_0.152-0ubuntu2.debian.tar.gz
-x@y:~/RetroRig/supplemental/mame$ wget http://archive.ubuntu.com/ubuntu/pool/multiverse/m/mame/mame_0.152.orig.tar.xz
+x@y:~$ cd RetroRig-ES/supplemental/
+x@y:~/RetroRig-ES/supplemental$ mkdir mame
+x@y:~/RetroRig-ES/supplemental$ cp build-gens-ppa.sh build-mame-ppa.sh
+x@y:~/RetroRig-ES/supplemental$ cd mame
+x@y:~/RetroRig-ES/supplemental/mame$ wget http://archive.ubuntu.com/ubuntu/pool/multiverse/m/mame/mame_0.152-0ubuntu2.dsc
+x@y:~/RetroRig-ES/supplemental/mame$ wget http://archive.ubuntu.com/ubuntu/pool/multiverse/m/mame/mame_0.152-0ubuntu2.debian.tar.gz
+x@y:~/RetroRig-ES/supplemental/mame$ wget http://archive.ubuntu.com/ubuntu/pool/multiverse/m/mame/mame_0.152.orig.tar.xz
 ```
 
 <a name="ubuntu-step3"></a>
-![](http://www.libregeek.org/RetroRig/wiki-images/ubuntu-3.png)
+![](http://www.libregeek.org/RetroRig-ES/wiki-images/ubuntu-3.png)
 
 Now we have to rename some files and descriptions.
 
 ```
-x@y:~/RetroRig/supplemental/mame$ mv mame_0.152-0ubuntu2.dsc mame.dsc
-x@y:~/RetroRig/supplemental/mame$ mv mame_0.152-0ubuntu2.debian.tar.gz mame.debian.tar.gz
+x@y:~/RetroRig-ES/supplemental/mame$ mv mame_0.152-0ubuntu2.dsc mame.dsc
+x@y:~/RetroRig-ES/supplemental/mame$ mv mame_0.152-0ubuntu2.debian.tar.gz mame.debian.tar.gz
 ```
 
 The source should be uploaded to the libregeek server. It could directly be linked to a third-party server,
 but after it's not guarantied that this server will keep the file, it's safer to 
 use libregeek. Furthermore, Github is an excellent place to store or retrieve source code from.
 If the source code must be altered, Github is actually the only choice. To achieve 
-reproducible compile results, a baseline naming scheme should be used with `retrorig-pl0` for
+reproducible compile results, a baseline naming scheme should be used with .retrorig-es-pl0` for
 the original version and then counting for the patch levels. Like just explained for third party servers,
 also on Github we firstly fork external projects into our own repositories, create the 
 necessary tags or branches there and refer to those in the build scripts. 
 
 In addition we need to change the build script to the new program name.
 ```
-x@y:~/RetroRig/supplemental/mame$ sed -i "s|gens|mame|g" ../build-mame-ppa.sh
+x@y:~/RetroRig-ES/supplemental/mame$ sed -i "s|gens|mame|g" ../build-mame-ppa.sh
 ```
 
 <a name="ubuntu-step4"></a>
-![](http://www.libregeek.org/RetroRig/wiki-images/ubuntu-4.png)
+![](http://www.libregeek.org/RetroRig-ES/wiki-images/ubuntu-4.png)
 
 Now we need to adapt some files to our project. 
 
@@ -118,31 +118,31 @@ e-mail and will only be accepted by Launchpad if the e-mail address corresponds 
 
 First we unpack the debian template archive, then we move the file to `supplemental/program/`
 ```
-x@y:~/RetroRig/supplemental/mame$ tar xfz mame.debian.tar.gz 
-x@y:~/RetroRig/supplemental/mame$ mv debian/changelog .
-x@y:~/RetroRig/supplemental/mame$ gedit changelog
+x@y:~/RetroRig-ES/supplemental/mame$ tar xfz mame.debian.tar.gz 
+x@y:~/RetroRig-ES/supplemental/mame$ mv debian/changelog .
+x@y:~/RetroRig-ES/supplemental/mame$ gedit changelog
 ```
 
 It should then look like
 ```
 mame (version_placeholder) trusty; urgency=medium
 
-  * Packaged for project RetroRig
+  * Packaged for project RetroRig-ES
 
  -- Frank Drebin <frank.drebin@ps.com>  Thu, 18 Sep 2014 23:00:00 +0200
 ```
 If an earlier version of the package has been uploaded to the PPA before, don't forget to merge its log entry into the new changelog version!
 
 <a name="ubuntu-step5"></a>
-![](http://www.libregeek.org/RetroRig/wiki-images/ubuntu-5.png)
+![](http://www.libregeek.org/RetroRig-ES/wiki-images/ubuntu-5.png)
 
 ```
-x@y:~/RetroRig/supplemental/mame$ gedit mame.dsc
+x@y:~/RetroRig-ES/supplemental/mame$ gedit mame.dsc
 ```
 Delete the signing header and everything after the package list, starting with the checkums.
 The format is `native`, meaning that we upload the source code rather then using `bzr` or any other source control system.
 The version tag will later be processed by `sed`, same as in the change log: `Version: version_placeholder`
-As maintainer use `RetroRig Dev Team plus your mail address`.
+As maintainer use `RetroRig-ES Dev Team plus your mail address`.
 Delete the VCS entries.
 
 ```
@@ -151,7 +151,7 @@ Source: mame
 Binary: mame, mame-tools, mess, mess-data
 Architecture: any all
 Version: version_placeholder
-Maintainer: RetroRig Development Team <frank.drebin@ps.com>
+Maintainer: RetroRig-ES Development Team <frank.drebin@ps.com>
 Homepage: http://mamedev.org/
 Standards-Version: 3.9.4
 Build-Depends: debhelper (>= 9), libexpat1-dev, libflac-dev, libfontconfig1-dev, libjpeg8-dev, libportmidi-dev, libqt4-dev (>= 4.7), libsdl-ttf2.0-dev, libsdl1.2-dev, libxinerama-dev, subversion, python-dev, zlib1g-dev
@@ -165,16 +165,16 @@ Package-List:
 Copy the build dependencies into the clip board, we will need it in the next step.
 
 <a name="ubuntu-step6"></a>
-![](http://www.libregeek.org/RetroRig/wiki-images/ubuntu-6.png)
+![](http://www.libregeek.org/RetroRig-ES/wiki-images/ubuntu-6.png)
 
 ```
-x@y:~/RetroRig/supplemental/mame$ gedit ../build-mame-ppa.sh
+x@y:~/RetroRig-ES/supplemental/mame$ gedit ../build-mame-ppa.sh
 ```
  
 Adjust the header and versions:
 ```
 #========================================================================
-# Build Script for custom mame RetroRig PPA
+# Build Script for custom mame RetroRig-ES PPA
 #======================================================================== 
 #
 # Author      : beaumanvienna @ jc techno labs 2014
@@ -245,7 +245,7 @@ echo ""
 
 #unpack
 echo "unpacking template mame.debian.tar.gz"
-tar xfz ~/RetroRig/supplemental/mame/mame.debian.tar.gz
+tar xfz ~/RetroRig-ES/supplemental/mame/mame.debian.tar.gz
 ```
 
 Copy format file:
@@ -253,7 +253,7 @@ Copy format file:
 echo "format"
 rm -rf debian/source 
 mkdir debian/source
-cp ~/RetroRig/supplemental/mame/format debian/source/
+cp ~/RetroRig-ES/supplemental/mame/format debian/source/
 ```
 
 We don't need the file `debian/watch`, it's used to look out for new upstream source code. Neither do we want to use the series file in `debian/patches`. We use git to track the latest changes, or if we patch, then we do that locally and upload the patched code. So no patches needed in the package itself:
@@ -277,34 +277,34 @@ aclocal && autoconf && autoreconf -i && automake --add-missing
 Further down in the script there is a PPA stated where to upload the Debian package. Adjust it to your liking.
 
 <a name="ubuntu-step7"></a>
-![](http://www.libregeek.org/RetroRig/wiki-images/ubuntu-7.png)
+![](http://www.libregeek.org/RetroRig-ES/wiki-images/ubuntu-7.png)
 
 ```
-x@y:~/RetroRig/supplemental/mame$ mv debian/control .
-x@y:~/RetroRig/supplemental/mame$ gedit control
+x@y:~/RetroRig-ES/supplemental/mame$ mv debian/control .
+x@y:~/RetroRig-ES/supplemental/mame$ gedit control
 
 ```
 Adjust the maintainer and delete any VCS entries.
 
 <a name="ubuntu-step8"></a>
-![](http://www.libregeek.org/RetroRig/wiki-images/ubuntu-8.png)
+![](http://www.libregeek.org/RetroRig-ES/wiki-images/ubuntu-8.png)
 
 ```
-x@y:~/RetroRig/supplemental/mame$ mv debian/source/format .
-x@y:~/RetroRig/supplemental/mame$ gedit format
+x@y:~/RetroRig-ES/supplemental/mame$ mv debian/source/format .
+x@y:~/RetroRig-ES/supplemental/mame$ gedit format
 
 ```
 Change the format to native.
 
 <a name="ubuntu-step9"></a>
-![](http://www.libregeek.org/RetroRig/wiki-images/ubuntu-9.png)
+![](http://www.libregeek.org/RetroRig-ES/wiki-images/ubuntu-9.png)
 
 This is a good moment to revert your build operating system to a scratch install.
 Only this way you can make sure that all dependencies are satisfied correctly.
 For the very first compile run you can have the script fetch the build environment by using a second command line argument. Later on you can skip the second option ("update").
 ```
-x@y:~/RetroRig/supplemental/mame$ cd
-x@y:~$ ./RetroRig/supplemental/build-mame-ppa.sh compile update
+x@y:~/RetroRig-ES/supplemental/mame$ cd
+x@y:~$ ./RetroRig-ES/supplemental/build-mame-ppa.sh compile update
 ```
 
 You should see something like this:
@@ -331,27 +331,27 @@ drwxr-xr-x 11 yo yo 4,0K Sep 19 01:59 mame-0.152.0
 If it compiles, proceed to the next step. If not, jump back to the previous step and amend it.
 
 <a name="ubuntu-step10"></a>
-![](http://www.libregeek.org/RetroRig/wiki-images/ubuntu-10.png)
+![](http://www.libregeek.org/RetroRig-ES/wiki-images/ubuntu-10.png)
 
 Get your GPG keys ready as described [here](https://wiki.debian.org/Keysigning).
 
 Run
 ```
-x@y:~/RetroRig/supplemental/mame$ cd
-x@y:~$ ./RetroRig/supplemental/build-mame-ppa.sh 
+x@y:~/RetroRig-ES/supplemental/mame$ cd
+x@y:~$ ./RetroRig-ES/supplemental/build-mame-ppa.sh 
 ```
 and press `y` when being asked to upload.
 
 Check your mail account. Launchpad will send you an e-mail, to inform you about the package being accepted or rejected. If accepted, check the log files in your Launchpad repository. It can take quite a long time to compile. If compiled successfully, it can take another 10 minutes until the package is published. Only then you can do a `sudo apt-get update` to inform your operating system about the new software being available.
 
-Finally, we need to commit the changes to RetroRig:
+Finally, we need to commit the changes to RetroRig-ES:
 
 ```
-x@y:~$ cd ~/RetroRig
-x@y:~/RetroRig$ rm -rvf supplemental/mame/debian/ supplemental/mame/*orig* supplemental/*~ supplemental/*~
-x@y:~/RetroRig$ git status
-x@y:~/RetroRig$ git add supplemental/build-mame-ppa.sh supplemental/mame/
-x@y:~/RetroRig$ git commit -m "build script for packages mess and mame"
+x@y:~$ cd ~/RetroRig-ES
+x@y:~/RetroRig-ES$ rm -rvf supplemental/mame/debian/ supplemental/mame/*orig* supplemental/*~ supplemental/*~
+x@y:~/RetroRig-ES$ git status
+x@y:~/RetroRig-ES$ git add supplemental/build-mame-ppa.sh supplemental/mame/
+x@y:~/RetroRig-ES$ git commit -m "build script for packages mess and mame"
 [Ubuntu-14.04-Beta 29fc0af] build script for packages mess and mame
  6 files changed, 743 insertions(+)
  create mode 100755 supplemental/build-mame-ppa.sh

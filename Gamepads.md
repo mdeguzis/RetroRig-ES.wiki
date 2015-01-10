@@ -7,15 +7,15 @@
 <a name="about"></a>
 ***
 ### About this page
-This page serves as a configuration guide for the different supported controllers under RetroRig. Some controllers will be supported in the install script, and by default, others may require manual tweaking. Those that require such tweaking will only be included on the wiki.
+This page serves as a configuration guide for the different supported controllers under RetroRig-ES. Some controllers will be supported in the install script, and by default, others may require manual tweaking. Those that require such tweaking will only be included on the wiki.
 
 <a name="supported"></a>
 ***
 ### Controllers supported by default
 
-* [Xbox 360 Controller](https://github.com/ProfessorKaos64/RetroRig/wiki/Setting-up-the-Xbox-360-controller)
-* [Playstation DualShock 3 Controller](https://github.com/ProfessorKaos64/RetroRig/wiki/Setting-up-the-PS3-controller)
-* [Generic 16 button USB](https://github.com/ProfessorKaos64/RetroRig/wiki/Setting-up-the-generic-controller)
+* [Xbox 360 Controller](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/Setting-up-the-Xbox-360-controller)
+* [Playstation DualShock 3 Controller](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/Setting-up-the-PS3-controller)
+* [Generic 16 button USB](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/Setting-up-the-generic-controller)
 
 <a name="unsupported"></a>
 ***
@@ -28,6 +28,6 @@ The list below is a rough overview of unsupported emulators for certain gamepads
 <a name="layouts"></a>
 ***
 ### Gamepad Button Mappings/Layouts
-* [Xbox 360 Controller](https://github.com/ProfessorKaos64/RetroRig/wiki/Layout-Xbox-360-Controller)
-* [Playstation 3 Controller](https://github.com/ProfessorKaos64/RetroRig/wiki/Layout-PS3-Sixaxis-Controller)
-* [Generic 16 button USB](https://github.com/ProfessorKaos64/RetroRig/wiki/generic_16btn_USB)
+* [Xbox 360 Controller](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/Layout-Xbox-360-Controller)
+* [Playstation 3 Controller](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/Layout-PS3-Sixaxis-Controller)
+* [Generic 16 button USB](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/generic_16btn_USB)

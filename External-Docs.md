@@ -1,11 +1,11 @@
 ### XBMC
 * [Rom Collection Browser](http://code.google.com/p/romcollectionbrowser/wiki/Welcome)
 * [XBMC keyboard.xml file help](http://forum.xbmc.org/showthread.php?tid=89630)
-* [RetroRig's Default XBMC Skin (orig. code)](http://forum.xbmc.org/showthread.php?tid=159405)
+* [RetroRig-ES's Default XBMC Skin (orig. code)](http://forum.xbmc.org/showthread.php?tid=159405)
 
 ***
 ### Emulator Documentation
-Internal/external docs moved to [Emulator Resource Page](https://github.com/ProfessorKaos64/RetroRig/wiki/Emulator-Resource-Page)
+Internal/external docs moved to [Emulator Resource Page](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/Emulator-Resource-Page)
 
 ***
 ### Supplemental Guides

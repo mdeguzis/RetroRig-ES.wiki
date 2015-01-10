@@ -5,7 +5,7 @@
 <a name="about"></a>
 ***
 ###  About
-This section services to describe the desktop shortcut structure and how scripts call each other. You can consider this part of the explanation in the [XBMC](https://github.com/ProfessorKaos64/RetroRig/wiki/XBMC) wiki stub.
+This section services to describe the desktop shortcut structure and how scripts call each other. You can consider this part of the explanation in the [XBMC](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/XBMC) wiki stub.
 
 <a name="background"></a>
 ***

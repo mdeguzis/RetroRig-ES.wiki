@@ -12,7 +12,7 @@ QtSixA is the Sixaxis Joystick Manager. It can connect PS3 hardware (Sixaxis/Dua
 <a name="pairing"></a>
 ### The pairing process
 
-RetroRig interactively pairs your controller in the setup process or via the gamepad settings option. The process is quite simple, but can be hard to wrangle, due to the tedious textual replacements that some emulators and programs need because of the Bluetooth MAC address. 
+RetroRig-ES interactively pairs your controller in the setup process or via the gamepad settings option. The process is quite simple, but can be hard to wrangle, due to the tedious textual replacements that some emulators and programs need because of the Bluetooth MAC address. 
 
 **The main functions**
 function gp_ps3_blu()  

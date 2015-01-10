@@ -4,7 +4,7 @@
 * [BIOS Files (Sega CD)](#bios)
 * [System Requirements](#sysreq)
 * [Default Settings](#defaultgfx)
-* [Running Games with Gens GS Under RetroRig](#running)
+* [Running Games with Gens GS Under RetroRig-ES](#running)
 * [Troubleshooting](#troubleshooting)
 * [Known games to have issues with Gens GS](#issuesgames)
 
@@ -18,7 +18,7 @@ Gens remains known as perhaps the best Genesis/Mega Drive emulator around.
 ***
 ###  Configuration File Locations
 ```
-.retrorig/.gens/gens.cfg
+.retrorig-es/.gens/gens.cfg
 ```
 
 <a name="bios"></a>
@@ -26,9 +26,9 @@ Gens remains known as perhaps the best Genesis/Mega Drive emulator around.
 ###  BIOS Files (Sega CD)
 The Sega CD does require a BIOS file be specified in order to us the system. Gens GS accepts USA, Japan, and Europe BIOS types. The BIOS file itself is specified directly in `gens.cfg`. You can load this BIOS a number of ways:
 
-1. Use the main setup file, `retrorig_setup.sh` you used to install RetroRig, under RetroRig Settings > BIOS Loader. This function is needed, due to Gens GS's configuration file explicitly needing the exact file name specified, in contrast to Mednafen expecting the file based on the ROM you are using.
-2. Use the RetroRig Settings menu from the main XBMC window (beta only at the moment). Navigate to Emulator Settings > Gens (Main Configuration). The config file will launch, which you can then use to specify your BIOS file.
-3. Place the BIOS file manually in whichever folder you want (preferably `RetroRig/BIOS/Gens`), and specify the file in gens.cfg
+1. Use the main setup file, .retrorig-es_setup.sh` you used to install RetroRig-ES, under RetroRig-ES Settings > BIOS Loader. This function is needed, due to Gens GS's configuration file explicitly needing the exact file name specified, in contrast to Mednafen expecting the file based on the ROM you are using.
+2. Use the RetroRig-ES Settings menu from the main XBMC window (beta only at the moment). Navigate to Emulator Settings > Gens (Main Configuration). The config file will launch, which you can then use to specify your BIOS file.
+3. Place the BIOS file manually in whichever folder you want (preferably `RetroRig-ES/BIOS/Gens`), and specify the file in gens.cfg
 
 ##### An example chunk of configuration code is as so:
 ```
@@ -39,7 +39,7 @@ The Sega CD does require a BIOS file be specified in order to us the system. Gen
 Europe CD BIOS=
 Genesis BIOS=
 Japan CD BIOS=
-USA CD BIOS=/home/test/RetroRig/BIOS/Fusion/SegaCD Model 2 BIOS V2.11.bin
+USA CD BIOS=/home/test/RetroRig-ES/BIOS/Fusion/SegaCD Model 2 BIOS V2.11.bin
 ```
 
 BIOS files **will not** be provided. Please do not ask for them. 
@@ -67,7 +67,7 @@ There are number of tweaks I have made to Gens GS, and they will always be up fo
 
 <a name="running"></a>
 ***
-###  Running Games with Gens GS Under RetroRig
+###  Running Games with Gens GS Under RetroRig-ES
 Antimicro makes save/load states, as well as graceful exits of Gens GS possible
 
 ##### Antimicro
@@ -83,7 +83,7 @@ AntiMicro will launch in a hidden mode when you launch a Sega CD/32X game. When 
 <a name="troubleshooting"></a>
 ***
 ###  Troubleshooting
-There are a number of things to try and get more stable or perfect playback. Due to this emulator just being recently added, scenarios and fixes will show up here over time. Please consider beta testing RetroRig for us to help identify game compatibility.
+There are a number of things to try and get more stable or perfect playback. Due to this emulator just being recently added, scenarios and fixes will show up here over time. Please consider beta testing RetroRig-ES for us to help identify game compatibility.
 
 ##### I Get bars on the top and bottom of my game!
 I have only seen this on Sonic CD so far, but further testing is needed.

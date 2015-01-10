@@ -15,13 +15,13 @@ Stella is an emulator for the Atari 2600 game console, and takes its name from t
 ###  Configuration File Locations
 The configuraiton files for this component are located at:
 ```
-/home/your_user/.retrorig/.stella
+/home/your_user/.retrorig-es/.stella
 ```
 
 <a name="graphics"></a>
 ***
 ### Video/Graphics Options
-If you do have trouble running Stella for an Atari 2600 Game, try changing your graphical mode to "Software Renderer," vs "OpenGL. The below two lines represent both modes in the `~/.retrorig/.stella/stellarc` file.
+If you do have trouble running Stella for an Atari 2600 Game, try changing your graphical mode to "Software Renderer," vs "OpenGL. The below two lines represent both modes in the `~/.retrorig-es/.stella/stellarc` file.
 
 **OpenGL**  
 ```

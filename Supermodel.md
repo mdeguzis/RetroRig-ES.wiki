@@ -1,7 +1,7 @@
 * [About](#about)
 * [Compiling Supermodel and Post Configuration](#compiling-setup)
 * [Running Games Under Supermodel3](#running)
-* [(Advanced) Adding Supermodel3 Games To RetroRig](#adding)
+* [(Advanced) Adding Supermodel3 Games To RetroRig-ES](#adding)
 * [Additional Documentation](#docs)
 
 <a name="about"></a>
@@ -10,7 +10,7 @@
 Supermodel is available in both 32-bit and 64-bit flavors for Windows and for Mac OS X. Keep in mind that the emulator is in a very preliminary state. Because it currently lacks a user interface, familiarity with your system's terminal or command prompt is essential. Supermodel3 runs many popular Sega arcade cabinets, such as The Lost World, Star Wars Trilogy Arcade, and Virtua On!
 
 ##### Please Note!!!
-Supermodel3 arcade games are NOT supported by RetroRig!!! This information is for **advanced users** only at this time.
+Supermodel3 arcade games are NOT supported by RetroRig-ES!!! This information is for **advanced users** only at this time.
 
 <a name="compiling-setup"></a>
 ***
@@ -93,12 +93,12 @@ the default."
 
 <a name="adding"></a>
 ***
-### (Advanced) Adding Supermodel3 Games To RetroRig
-This section details the general overview of adding supermodel3 support to RetroRig.
+### (Advanced) Adding Supermodel3 Games To RetroRig-ES
+This section details the general overview of adding supermodel3 support to RetroRig-ES.
 
-##### If you wish to add Supermodel3 Sega games to RetroRig, the rough steps are below:
+##### If you wish to add Supermodel3 Sega games to RetroRig-ES, the rough steps are below:
 
-1. Run RetroRig
+1. Run RetroRig-ES
 2. Open the context menu and choose to add a new ROM collection
 3. Choose "Scrape Game Info and Artwork Online", although it won't matter what you choose here
 4. For platform, choose Other and enter "Supermodel3"
@@ -106,17 +106,17 @@ This section details the general overview of adding supermodel3 support to Retro
 7. For emulator params, accept the "%ROM%" default
 8. Choose the path to your supermodel3 ROMs (zip archives)
 9. File Mask should be "*.zip"
-10. You can create a folder under `RetroRig/Artwork/Supermodel3` and previous to this step or choose any folder you wish
+10. You can create a folder under `RetroRig-ES/Artwork/Supermodel3` and previous to this step or choose any folder you wish
 11. Finish
 
 ##### If you wish to make the center button exit/save/load the game (hard-coded to `Esc`):
 
 1. Create an antimicro gamepad profile with the center button set to Esc (exit), the left joystick click to F5 (save), and the right joystick click to F7 (load).
-2. Place this in your `~/.retrorig/.config/antimicro/` directory. 
-3. Modify your `~/.retrorig/.xbmc/userdata/addon_data/script.games.rom.collection.browser/config.xml` file simlilar to below:
+2. Place this in your `~/.retrorig-es/.config/antimicro/` directory. 
+3. Modify your `~/.retrorig-es/.xbmc/userdata/addon_data/script.games.rom.collection.browser/config.xml` file simlilar to below:
 
 ```
-<preCmd>antimicro --hidden --profile /home/test/.retrorig/.config/antimicro/am_supermodel3_ps3_blu.joystick.xml &amp;</preCmd>
+<preCmd>antimicro --hidden --profile /home/test/.retrorig-es/.config/antimicro/am_supermodel3_ps3_blu.joystick.xml &amp;</preCmd>
 <postCmd>killall antimicro</postCmd> 
 ```
 
@@ -127,4 +127,4 @@ This section details the general overview of adding supermodel3 support to Retro
 ### Additional Documentation
 * [Supermodel3 Usage](http://www.supermodel3.com/Usage.html)
 * [Compiling (forum post)](http://www.supermodel3.com/Forum/viewtopic.php?f=7&t=311)
-* [Supermodel3 Readme](http://www.libregeek.org/RetroRig/Ubuntu-Trusty/emulators/Supermodel3/README.txt)
+* [Supermodel3 Readme](http://www.libregeek.org/RetroRig-ES/Ubuntu-Trusty/emulators/Supermodel3/README.txt)
