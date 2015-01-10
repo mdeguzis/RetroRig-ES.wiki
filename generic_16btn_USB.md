@@ -259,7 +259,7 @@ Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
 
-<a name="n64"></a>
+<a name="nds"></a>
 ***
 #### Nintendo DS
 
