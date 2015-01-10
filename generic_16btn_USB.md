@@ -266,13 +266,13 @@ Quick Load State (Right-Thumstick click)
 ````
 Primary Control: Joystick, Dpad
 Stylus Control: Joystick
-Stylus Click: RT
+Stylus Click: RB
 A (B)
 B (A)
 Y (X)
 X (Y)
-L (LB)
-R (RB)
+L (LT)
+R (RT)
 Start (Start)
 Select (Select)
 Exit emulator (Guide)
