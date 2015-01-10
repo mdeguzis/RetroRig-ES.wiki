@@ -13,6 +13,12 @@
 ![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Cherry%20Bonus.png "you for playing!")
 
 ***
+
+### Temporary WARNING!
+This wiki is in a transitioning save from the old RetroRig wiki. Please be patient while certain pages are transitioned. Thanks!
+
+-pk
+
 ### Welcome to the RetroRig-ES Wiki!
 Here you can find information on the RetroRig-ES projects, as well as tips and tricks on getting RetroRig-ES to work on your Ubuntu installation. Some sections may be incomplete, so please be patient. If folks are interested in contributing, please let me know! You can also click [here](https://github.com/ProfessorKaos64/RetroRig-ES/blob/master/README.md) for a direct link to the README.md file in the git repository.
 
