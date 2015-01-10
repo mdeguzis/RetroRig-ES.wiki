@@ -10,8 +10,7 @@
 ![alt text](http://files.softicons.com/download/game-icons/super-mario-icons-by-sandro-pereira/png/48/Retro%20Coin.png "Another")
 ![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Frygar.png "Castle")
 ![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Super%20Mushroom.png "Thank")
-![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Cherry%20Bonus.png "you")
-![alt text](http://www.veryicon.com/icon/64/System/Arcade%20Daze/Pooka.png "for playing!")
+![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Cherry%20Bonus.png "you for playing!")
 
 ***
 ### Welcome to the RetroRig-ES Wiki!
