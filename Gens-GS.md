@@ -44,6 +44,20 @@ USA CD BIOS=/home/test/RetroRig-ES/BIOS/Fusion/SegaCD Model 2 BIOS V2.11.bin
 
 BIOS files **will not** be provided. Please do not ask for them. 
 
+#### Starting a Sega CD game for the first time
+This step should only be a one-time operation you will have to do. 
+
+1. Start a game and get to the Sega CD boot screen,
+2. Press B on your gamepad (O on PS3 gamepad). 
+3. You should see the "Music loader/Settings screen." 
+4. Arrow down to "Memory" and hit A (X on PS3 gamepad) to select. 
+5. Press Any button
+6. Arrow up to Format [RAM]
+7. Hit A (X on PS3 Gamepad) to format the RAM cartridge, confirm with yes.
+8. Press any button
+9. Select Exit
+10. Arrow up to "CD-ROM" and hit A (X on PS3 Gamepad) to start the game.
+
 <a name="sysreq"></a>
 ***
 ###  System Requirements
