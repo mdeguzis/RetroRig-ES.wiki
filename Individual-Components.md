@@ -23,11 +23,10 @@ Here you can find a current list of the individual components used for RetroRig-
 * [Mednafen](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/mednafen)
 * [MESS](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/mess)
 * [Mupen64plus](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/mupen64plus)
-* [ROM Collection Browser](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/ROM-Collection-Browser)
+* [EmulationStation](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/EmulationStation)
 * [Stella](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/stella)
 * [Ubuntu 14.04 LTS](releases.ubuntu.com/14.04/)
 * [xboxdrv](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/xboxdrv)
-* [XBMC](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/XBMC)
 
 <a name="pkg"></a>
 ***
