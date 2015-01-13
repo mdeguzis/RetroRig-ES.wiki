@@ -156,10 +156,10 @@ Accepted formats for ROMs: *.v64,*.z64,*.zip, *.bin
 Notes:   
 
 ***
-#### Nintendo DS
-Emulator in use: desmume (libretro)
+#### Nintendo DS  
+Emulator in use: desmume (libretro)  
 Emulator parameters: %ROM%   
-Accepted formats for ROMs: *.nds
+Accepted formats for ROMs: *.nds  
 Notes:  
 
 ***
