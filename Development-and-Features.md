@@ -32,8 +32,6 @@ For the time being, the RetroRig-ES development phases fall into place as follow
 
 ##### Main features
 
-* Hotplugging support in XBMC for supported wireless controllers. If you PS3 Controller turns off, turn it back on and you're back to gaming!
-* Patched XBMC version with improved logging when running RetroRig-ES
 * Additional logging
 * Modular design to allow any functional emulator that is gamepad friendly
 * Auto-install software, emulator configs, and required components
@@ -41,16 +39,12 @@ For the time being, the RetroRig-ES development phases fall into place as follow
 * Steam launcher integration on the main screen
 * Preset Controller mappings for supported gamepads
 * Save state, load state, exit emulators with gamepad
-* A cobbled together "first run" state of RCB with a blank games database and pre-set configs
+* A cobbled together "first run" state of EmulationStation
 * Functions to update git repo, emulator binaries, upgrade system and more
-* MAME offline scrapper system built in (artwork almost ready)
-* Automatically start XBMC, then with custom home screen
+* Automatically start EmulationStation
 * Unity configuration set during config-setup to lengthen screen timeout + remove screen lock
 * samba share and SSH access optoins for remote ROMs folder access
-* Quick settings option to update XBMC and it's relevant configs, rather than make user do a full install.
-* RetroRig-ES uses it's own dotfile (.retrorig-es) so folks can still use regular ol' XBMC without issue
-* XBMC version based on fernetMenta/xbmc
-* Dual-head support with new XBMC version
+* RetroRig-ES uses it's own dotfile (.retrorig-es) so folks can still use regular ol' EmulationStation without issue
 
 ##### Settings features
 * Load ROMs
