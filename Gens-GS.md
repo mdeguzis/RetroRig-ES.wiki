@@ -45,7 +45,7 @@ USA CD BIOS=/home/test/RetroRig-ES/BIOS/Fusion/SegaCD Model 2 BIOS V2.11.bin
 BIOS files **will not** be provided. Please do not ask for them. 
 
 #### Starting a Sega CD game for the first time
-This step should only be a one-time operation you will have to do. 
+This step should only be a one-time task you will have to do for any and all games.
 
 1. Start a game and get to the Sega CD boot screen,
 2. Press B on your gamepad (O on PS3 gamepad). 
