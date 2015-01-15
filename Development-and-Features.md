@@ -65,7 +65,6 @@ Next release is: **0.X.X**
 
 Goals for next release:
 
-* Sega Saturn support (stable branch libretro-yabause)
 * Scummvm support (tesing branch libretro-scummvm)
 * Atari Jaguar support (testing branch libretro-virtualjaguar )
 * Bandai Wonderswan support (stable branch libretro-beetle-wswan)
