@@ -65,7 +65,13 @@ Next release is: **0.X.X**
 
 Goals for next release:
 
-* Evaluation of all libretro cores against current emulator assignments for all systems
+* Sega Saturn support (stable branch libretro-yabause)
+* Scummvm support (tesing branch libretro-scummvm)
+* Atari Jaguar support (testing branch libretro-virtualjaguar )
+* Atari 7800 support (
+* Bandai Wonderswan support (stable branch libretro-beetle-wswan)
+* 3DO support (testing branch libretro-4dO)
+* VirtualBoy support (stable branch libretro-beetle-vb)
 * Log file fixes
 * Code cleanup / syntax fixes
 * Package updates for PPA builds
@@ -76,6 +82,11 @@ Goals for next release:
 ### Upcoming Planned Features
 This section notes some features I would like to implement. No "release date" will be given. Some features will trickle into upcoming releases, others are merely "pipedreams" that I must look into. Please do not expect all items below to become part of RetroRig-ES. Please request features on the issues page.
 
+* Evaluation of all libretro cores against current emulator assignments for all systems
+* DosBox support (tesing branch libretro-dosbox)
+* Vectrex support (testing branch libretro-vecx)
+* MSX support (testing branch libretro-fmsx)
+* Neo Geo Pocket (stable branch libretro-beetle-ngp)
 * Support for Xbox One and Playstation 4 controllers (This likely will require kernel 3.17, maybe a manual patch?).
 * Start with a core set of 8 or so emulators, allow users to enable new ones
 * System/Console support for: Atari Jaguar, Sega Model 3 (arcade cabinet), Sega Model 2 (arcade cabinet)
