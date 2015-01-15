@@ -1,5 +1,6 @@
 ### Supported game consoles under Ubuntu
 ***
+* 3DO (beta only)
 * Atari 2600
 * Atari Lynx
 * Game Boy
@@ -13,6 +14,7 @@
 * Nintendo Entertainment System
 * Nintendo Gamecube
 * Nintendo Wii
+* ScummVM (beta only)
 * Sega 32X
 * Sega CD
 * Sega Game Gear
