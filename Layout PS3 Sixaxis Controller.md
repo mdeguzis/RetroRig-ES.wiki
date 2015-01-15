@@ -15,7 +15,7 @@
 * [Playstation 2](#ps2)
 * [Playstation Portable](#psp)
 * [PS1/PSX](#ps1)
-* [ScummVM](#svm)
+* [ScummVM (beta only)](#svm)
 * [Sega CD/32X](#cd32x)
 * [Sega Game Gear](#gg)
 * [Sega Genesis](#gen)
