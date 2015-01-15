@@ -1,6 +1,6 @@
 ### Controller Layout: Playstation 3 Sixaxis Controller
 
-* [3DO](#3do)
+* [3DO (beta only)](#3do)
 * [Atari 2600](#at2600)
 * [Atari Lynx](#lynx)
 * [Gamecube](#gamecube)
