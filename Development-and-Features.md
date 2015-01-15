@@ -68,7 +68,7 @@ Goals for next release:
 * Sega Saturn support (stable branch libretro-yabause)
 * Scummvm support (tesing branch libretro-scummvm)
 * Atari Jaguar support (testing branch libretro-virtualjaguar )
-* Atari 7800 support (
+* Atari 7800 support (testing branch libretro-prosystem)
 * Bandai Wonderswan support (stable branch libretro-beetle-wswan)
 * 3DO support (testing branch libretro-4dO)
 * VirtualBoy support (stable branch libretro-beetle-vb)
