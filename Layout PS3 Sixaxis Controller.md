@@ -15,6 +15,7 @@
 * [Playstation 2](#ps2)
 * [Playstation Portable](#psp)
 * [PS1/PSX](#ps1)
+* [ScummVM](#svm)
 * [Sega CD/32X](#cd32x)
 * [Sega Game Gear](#gg)
 * [Sega Genesis](#gen)
@@ -344,6 +345,20 @@ R3 (Right Joystick Click)
 Start (Start)
 Select (Select)
 Exit emulator (PS Button)
+````
+
+<a name="svm"></a>
+***
+#### ScummVM
+
+````
+Primary Control: Dpad
+Click/OK (○ circle)
+Highlight in ScummVM menu (× cross)
+In-Game ScummVM menu (Start)
+Exit emulator (PS Button)
+Quick Save State (not supported)
+Quick Load State (not supported)
 ````
 
 <a name="cd32x"></a>
