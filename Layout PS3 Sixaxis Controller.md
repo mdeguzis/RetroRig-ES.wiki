@@ -1,5 +1,6 @@
 ### Controller Layout: Playstation 3 Sixaxis Controller
 
+* [3DO](#3do)
 * [Atari 2600](#at2600)
 * [Atari Lynx](#lynx)
 * [Gamecube](#gamecube)
@@ -24,6 +25,22 @@
 * [TurboGraphx 16](tb16)
 * [Wii](#wii)
 * [XBMC](#xbmc)
+
+<a name="3do"></a>
+***
+#### 3DO
+````
+Primary Control: dpad
+A (□ square)
+B (× cross)
+C (△ triangle)
+L (R1)
+R (L2)
+Options (Select)
+Pause (Start)
+Quick Save State (not supported at the moment)
+Quick Load State (not supported at the moment)
+````
 
 <a name="at2600"></a>
 ***
