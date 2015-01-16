@@ -3,6 +3,7 @@
 * [3DO (beta only)](#3do)
 * [Atari 2600](#at2600)
 * [Atari Lynx](#lynx)
+* [Bandai Wonderswan (beta only)](#wswan)
 * [Gamecube](#gamecube)
 * [GB](#gb)
 * [GBA](#gba)
@@ -30,6 +31,7 @@
 <a name="3do"></a>
 ***
 #### 3DO
+This emulator is currently being implemented in the beta branch(s) and is not yet complete!!!
 ````
 Primary Control: dpad
 A (□ square)
@@ -68,6 +70,21 @@ B (inner) (× cross)
 A (outer) (○ circle)
 Option 1 (upper): R1
 Option 2 (lower): R2
+Pause (Start)
+Select (Select)
+Exit emulator (PS Button)
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
+````
+
+<a name="wswan"></a>
+***
+#### Bandai Wonderswan
+This emulator is currently being implemented in the beta branch(s) and is not yet complete!!!
+```
+Primary control: Dpad
+B (× cross)
+A (○ circle)
 Pause (Start)
 Select (Select)
 Exit emulator (PS Button)
@@ -485,6 +502,7 @@ Quick Load State (Right-Thumstick click)
 <a name="vb"></a>
 ***
 #### Virtual Boy
+This emulator is currently being implemented in the beta branch(s) and is not yet complete!!!
 ````
 Primary Control: Dpad
 A (× cross)
