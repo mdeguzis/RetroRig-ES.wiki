@@ -23,6 +23,7 @@
 * [Sega Master System](#sms)
 * [SNES](#snes)
 * [TurboGraphx 16](tb16)
+* [Virtual Boy (beta only)](#vb)
 * [Wii](#wii)
 * [XBMC](#xbmc)
 
@@ -478,6 +479,24 @@ VI (R1)
 Exit emulator (PS Button)  
 Quick Save State (Left-Thumbstick click)  
 Quick Load State (Right-Thumstick click)  
+````
+
+
+<a name="vb"></a>
+***
+#### Virtual Boy
+````
+Primary Control: Dpad
+A (× cross)
+C (○ circle)
+Z (R1)
+L (L1)
+R (R1)
+Select (Select)
+Start (Start)
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
+Exit emulator (PS Button)
 ````
 
 <a name="wii"></a>
