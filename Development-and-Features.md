@@ -66,7 +66,6 @@ Next release is: **0.X.X**
 Goals for next release:
 
 * Scummvm support (tesing branch libretro-scummvm)
-* Atari Jaguar support (testing branch libretro-virtualjaguar )
 * Bandai Wonderswan support (stable branch libretro-beetle-wswan)
 * 3DO support (testing branch libretro-4dO)
 * VirtualBoy support (stable branch libretro-beetle-vb)
