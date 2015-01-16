@@ -61,7 +61,7 @@ For the time being, the RetroRig-ES development phases fall into place as follow
 **Note:** There are so many big changes coming to the next master branch release, that the version number will get a big bump up. Version numbers don't mean much to most, but I try to use them to denote the development stages (see "Version notation" above).
 
 The current release is: **0.3.0**    
-Next release is: **0.X.X** 
+Next release is: **0.5.1** 
 
 Goals for next release:
 
