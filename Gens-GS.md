@@ -19,9 +19,9 @@ Gens remains known as perhaps the best Genesis/Mega Drive emulator around.
 ***
 ###  Features
 
-| In-Game Save | Save State   | Load State | Custom Resolution |   Comments   |
-|:--------------|:-----------:|:----------:|:-----------------:|:-------------|
-|       X       |      X      |      X     |        Yes        |              |
+| In-Game Save | Save State   | Load State |  Resolution Support   |   Comments   |
+|:--------------|:-----------:|:----------:|:---------------------:|:-------------|
+|       X       |      X      |      X     | YES                   |              |
 
 
 <references/>
