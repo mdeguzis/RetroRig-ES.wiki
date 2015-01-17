@@ -1,5 +1,6 @@
 ### Table of Contents
 * [About](#about)
+* [Features](#features)
 * [Configuration File Locations](#config)
 * [BIOS Files (Sega CD)](#bios)
 * [System Requirements](#sysreq)
@@ -13,6 +14,17 @@
 ###  About
 Gens has been developing for a long time in the Windows platform until it was even ported to BEos and Linux, this means that one of the best emulators can be used by almost everyone.
 Gens remains known as perhaps the best Genesis/Mega Drive emulator around. 
+
+<a name="features"></a>
+***
+###  Features
+
+| In-Game Save | Save State   | Load State | Custom Resolution |   Comments   |
+|:--------------|:-----------:|:----------:|:-----------------:|:-------------|
+|       X       |      X      |      X     |        Yes        |              |
+
+
+<references/>
 
 <a name="config"></a>
 ***
