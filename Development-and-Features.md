@@ -65,6 +65,7 @@ Next release is: **0.5.1**
 
 Goals for next release:
 
+* Workaround to be able to shutdown and reboot the system from Emulation Station
 * Scummvm support (tesing branch libretro-scummvm)
 * Bandai Wonderswan support (stable branch libretro-beetle-wswan)
 * 3DO support (testing branch libretro-4dO)
