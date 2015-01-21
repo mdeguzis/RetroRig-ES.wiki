@@ -26,7 +26,6 @@
 * [TurboGraphx 16](tb16)
 * [Virtual Boy (beta only)](#vb)
 * [Wii](#wii)
-* [XBMC](#xbmc)
 
 <a name="3do"></a>
 ***
@@ -539,37 +538,4 @@ Swap Discs (Keyboard "C") - unfortunately, this requires a keyboard or mouse for
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 Exit emulator (PS Button)
-````
-
-<a name="xbmc"></a>
-#### XBMC Navigation
-Due to the dpad and triggers being mapped as buttons, the entire XML keyboard mapping file had to be rewritten.
-
-##### General
-````
-Primary Control: Dpad
-Back (○ circle)
-Context Menu (□ square)
-Full Screen, Menu on home screen (△ triangle)
-Scroll Up (L1)
-Scroll Down (R1)
-````
-##### Media
-````
-Volume Up (Right joystick up)
-Volume Down (Right joystick down)
-Pause (× cross)
-Stop (□ square)
-Fullscreen (△ triangle)
-Skip next (R1)
-Codec Info (○ circle)
-Show Time (Dpad Down)
-Info (Dpad up)
-OSD (Start)
-Analog Fast forward (R2)
-Analog Rewind (L2)
-BigStepForward (dpad up)
-BigStepBack (dpad down)
-StepBack (dpad left)
-StepForward (dpad right)
 ````
