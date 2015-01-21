@@ -1,7 +1,9 @@
 ### Controller Layout: Xbox 360
 
+* [3DO (beta only)](#3do)
 * [Atari 2600](#at2600)
 * [Atari Lynx](#lynx)
+* [Bandai Wonderswan (beta only)](#wswan)
 * [Gamecube](#gamecube)
 * [GB](#gb)
 * [GBA](#gba)
@@ -12,9 +14,10 @@
 * [NES](#nes)
 * [Nintendo 64](#n64)
 * [Nintendo DS](#nds)
+* [PS1/PSX](#ps1)
 * [Playstation 2](#ps2)
 * [Playstation Portable](#psp)
-* [PS1/PSX](#ps1)
+* [ScummVM (beta)](#svm)
 * [Sega CD/32X](#cd32x)
 * [Sega Game Gear](#gg)
 * [Sega Genesis](#gen)
@@ -22,7 +25,24 @@
 * [SNES](#snes)
 * [TurboGraphx 16](tb16)
 * [Wii](#wii)
-* [XBMC](#xbmc)
+
+
+<a name="3do"></a>
+***
+#### 3DO
+This emulator is currently being implemented in the beta branch(s) and is not yet complete!!!
+````
+Primary Control: dpad
+A (X)
+B (A)
+C (B)
+L (R)
+R (L)
+Options (Select)
+Pause (Start)
+Quick Save State (not supported at the moment)
+Quick Load State (not supported at the moment)
+````
 
 <a name="at2600"></a>
 ***
@@ -53,6 +73,21 @@ Option 2 (lower): RT
 Pause (Start)
 Select (Select)
 Exit emulator (Guide)
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
+````
+
+<a name="wswan"></a>
+***
+#### Bandai Wonderswan
+This emulator is currently being implemented in the beta branch(s) and is not yet complete!!!
+```
+Primary control: Dpad
+B (A)
+A (B)
+Pause (Start)
+Select (Select)
+Exit emulator (Guide button)
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
@@ -342,6 +377,21 @@ Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
 
+<a name="svm"></a>
+***
+#### ScummVM
+
+````
+Primary Control: Dpad
+Click/OK (B)
+Highlight in ScummVM menu (A)
+In-Game ScummVM menu (Start)
+Exit emulator (Guide Button)
+Quick Save State (not supported)
+Quick Load State (not supported)
+````
+
+
 <a name="cd32x"></a>
 ***
 #### Sega CD/32X
@@ -464,38 +514,4 @@ Swap discs (Keyboard "C") - Unfortunately, this requires a keyboard or mouse for
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 Exit emulator (Guide)
-````
-
-<a name="xbmc"></a>
-***
-#### XBMC Navigation
-Due to the dpad and triggers being mapped as buttons, the entire XML keyboard mapping file had to be rewritten.
-
-##### General
-````
-Primary Control: Dpad
-Back (B)
-Context Menu (X)
-Full Screen, Menu on home screen (Y)
-Scroll Up (LB)
-Scroll Down (RB)
-````
-##### Media
-````
-Volume Up (Right joystick up)
-Volume Down (Right joystick down)
-Pause (A)
-Stop (B)
-Fullscreen (X)
-Skip next (Y)
-Codec Info (LB)
-Show Time (RB)
-Info (Back)
-OSD (start)
-Fast forward (RT)
-Rewind (LT)
-BigStepForward (dpad up)
-BigStepBack (dpad down)
-StepBack (dpad left)
-StepForward (dpad right)
 ````
