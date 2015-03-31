@@ -16,7 +16,7 @@
 Support is started to expand to a few non-Ubuntu / Debian derivatives, so be sure to check this list often to see if your platform or distribution is supported. If it is not, you will receive a brief message when you start the setup script. Requests for platform/distribution support can be made via an issues ticket. Please note all distributions below are x86_64 (64 bit)
  
 * Ubuntu 14.04 LTS (recommended) 
-* Ubuntu 14.10 (Currently experiencing [issues](https://github.com/ProfessorKaos64/RetroRig-ES/issues/164))
+* Ubuntu 14.10 (in-progress, [packages need built](https://github.com/ProfessorKaos64/RetroRig-ES/blob/beta/supplemental/distro-compat-checks.md).)
 * Linux Mint 17
 * Deepin 2014
 
