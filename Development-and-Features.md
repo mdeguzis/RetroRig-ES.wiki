@@ -65,6 +65,7 @@ Next release is: **0.5.1**
 
 Goals for next release:
 
+* Support Ubuntu 15.04
 * Workaround to be able to shutdown and reboot the system from Emulation Station
 * Scummvm support (tesing branch libretro-scummvm)
 * Bandai Wonderswan support (stable branch libretro-beetle-wswan)
