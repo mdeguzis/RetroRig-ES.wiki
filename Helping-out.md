@@ -39,9 +39,12 @@ If you are interested in writing documentation, just submit a contact inquiry (t
 <a name="programming"></a>
 ***
 ### Programming
-If you are interested in programming, the project is in need of folks good with Python, the XML structure of XBMC, and writing addons for XBMC. There is a crude "settings" menu in > 0.9.5b of the RetroRig-ES, but it will need some big changes to be useful as a settings menu. Developing a competent native (XBMC) menu system for that area is one of the biggest examples where help is needed.
+
+##### Debugging and testing
 
 Debugging and programming XBMC is something that you can also help out with the team. You don't need to be an expert programmer. I started this project with moderate Bash programming skills, knowledge of XML, and thanks to JC on the team, now have gained a lot of knowledge from his code changes and tremendous help. Those that are handy with Python are extremely welcome, as well as C/Cpp programmers.
+
+##### Ideas / suggestions
 
 Have a good idea? Don't be afraid to ask! We are very open to adding neat features, so don't hesitate. If there is an emulator feature you cannot get in upstream code, it's possible we would be willing to work that in. There is always work to be done to improve the emulators, services, code, and more.
 
@@ -49,7 +52,7 @@ Features and implementations change over time, so it is hard to pinpoint a singu
 
 ##### systemd service files
 
-Currently, some help is needed converting the old Upstart/SysV xboxdrv service files we have, into systemd service files. Work has begun on this, but verification and testing are very welcome.
+Currently, some help is needed converting the old Upstart/SysV xboxdrv service files we have, into systemd service files. Work has begun on this, but verification and testing are very welcome. For information on writing service files, please see [this blog post](http://patrakov.blogspot.com/2011/01/writing-systemd-service-files.html)
 
 <a name="pkgs"></a>
 ***
