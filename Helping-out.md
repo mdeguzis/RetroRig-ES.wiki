@@ -47,6 +47,10 @@ Have a good idea? Don't be afraid to ask! We are very open to adding neat featur
 
 Features and implementations change over time, so it is hard to pinpoint a singular feature or issue that needs help. With that in mind, joining the IRC channel, contacting PK via libregeek.org, or an issues ticket, is often the best approach to reach out. 
 
+##### systemd service files
+
+Currently, some help is needed converting the old Upstart/SysV xboxdrv service files we have, into systemd service files. Work has begun on this, but verification and testing are very welcome.
+
 <a name="pkgs"></a>
 ***
 ### Building Software Packages
