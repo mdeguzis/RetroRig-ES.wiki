@@ -52,7 +52,7 @@ Features and implementations change over time, so it is hard to pinpoint a singu
 
 ##### systemd service files
 
-Currently, some help is needed converting the old Upstart/SysV xboxdrv service files we have, into systemd service files. Work has begun on this, but verification and testing are very welcome. For information on writing service files, please see [this blog post](http://patrakov.blogspot.com/2011/01/writing-systemd-service-files.html)
+Please see [this wiki entry](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/systemd-service-files/_edit) for more.
 
 <a name="pkgs"></a>
 ***
