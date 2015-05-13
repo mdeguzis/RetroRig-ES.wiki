@@ -52,7 +52,7 @@ Features and implementations change over time, so it is hard to pinpoint a singu
 
 ##### systemd service files
 
-Please see [this wiki entry](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/systemd-service-files/_edit) for more.
+Please see the [systemd service files](https://github.com/ProfessorKaos64/RetroRig-ES/wiki/systemd-service-files/_edit) wiki entry for more.
 
 <a name="pkgs"></a>
 ***
